@@ -11,8 +11,6 @@
 
 Freelancer: HD Edition is a mod that aims to improve every aspect of the game Freelancer (2003) while keeping the look and feel as close to vanilla as possible. Experience enhanced visuals with HD textures, high-quality soundtracks, and seamless gameplay with bug fixes and quality of life improvements. The mod is fully compatible with the original game, allowing for seamless integration into vanilla servers. Easy to install and customize, it revitalizes the beloved Freelancer experience for modern systems.
 
-This mod was made possible with the help of the [Freelancer: Nomad Legacy](https://freelancer2.space/en/) developers. Thanks to them for providing us their station textures.
-
 Join the Discord community for Freelancer: HD Edition!
 
 [![Freelancer: HD Edition Discord](https://img.shields.io/discord/873144025350295612.svg?label=Freelancer:%20HD%20Edition%20Discord&logo=Discord&colorB=7289da&style=for-the-badge)](https://discord.gg/HkAeTaFVQk)
@@ -80,17 +78,19 @@ Have something to contribute to make the mod even better? Feel free to create a 
 
 ## Credits
 - [BC46](https://github.com/BC46)
+  - Mod management
   - [HD Base Interiors and Planetscapes](https://www.moddb.com/addons/freelancer-hd-base-interiors-and-planetscapes) *([Mirror](https://github.com/FLHDE/freelancer-hd-base-interiors-and-planetscapes))*
   - [HD Character Models](https://www.moddb.com/addons/freelancer-hd-character-models) *([Mirror](https://github.com/FLHDE/freelancer-hd-character-models))*
-  - HD Ships
-  - HD Cockpits
-  - HD HUD
-  - HD Nebulae & Fog
-  - HD Vanilla Starspheres
+  - HD Ship textures
+  - HD Cockpit textures
+  - HD HUD textures
+  - HD Nebula & Fog textures
+  - HD Vanilla Starsphere textures
+  - HD Vanilla Planet textures
+  - HD Vanilla Station textures
   - HD Vanilla Nav Map and System Map
-  - HD Vanilla Asteroids
-  - HD Vanilla Planets
-  - Many general HD texture and visual effect additions
+  - HD Vanilla Asteroids textures
+  - Many general HD texture and HD visual effect additions
   - Many misc fixes
   - Many misc improvements
   - Reverse engineering
@@ -168,8 +168,6 @@ Have something to contribute to make the mod even better? Feel free to create a 
   - Support
 - Jean-loup Gailly, [Mark Adler](https://github.com/madler) & zlib-ng contributors
   - [zlib-ng](https://github.com/zlib-ng/zlib-ng)
-- [Jeider](https://github.com/Jeider) & RenderG
-  - [HD Station textures from Freelancer: The Nomad Legacy](https://www.moddb.com/mods/freelancer-nomad-legacy)
 - [Jeider](https://github.com/Jeider) & Whiskas T-Mech
   - [Freelancer Advanced Widescreen HUD](https://www.moddb.com/mods/freelacer-advanced-widescreen-hud)
 - [M0tah](https://the-starport.com/forums/user/m0tah)
@@ -189,8 +187,6 @@ Have something to contribute to make the mod even better? Feel free to create a 
   - General vanilla Freelancer bug fixes
   - General improvements
   - Weapon animation fixes
-- [Skotty](https://github.com/erikroe) & [Gibbon](https://www.moddb.com/members/gibbon)
-  - Emissive Manufacturing Platform windows
 - [Thaddeus](https://github.com/thaddeus-ex)
   - Solar and weapon model fixes
   - Bonn and Aomori station door fixes
