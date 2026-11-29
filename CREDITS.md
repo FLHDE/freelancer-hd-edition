@@ -1,0 +1,128 @@
+# Credits
+
+- [BC46](https://github.com/BC46)
+  - Mod management
+  - [HD Base Interiors and Planetscapes](https://www.moddb.com/addons/freelancer-hd-base-interiors-and-planetscapes) *([Mirror](https://github.com/FLHDE/freelancer-hd-base-interiors-and-planetscapes))*
+  - [HD Character Models](https://www.moddb.com/addons/freelancer-hd-character-models) *([Mirror](https://github.com/FLHDE/freelancer-hd-character-models))*
+  - HD Ship textures
+  - HD Cockpit textures
+  - HD HUD textures
+  - HD Nebula & Fog textures
+  - HD Vanilla Starsphere textures
+  - HD Vanilla Planet textures
+  - HD Vanilla Station textures
+  - HD Vanilla Nav Map and System Map
+  - HD Vanilla Asteroids textures
+  - Many general HD texture and HD visual effect additions
+  - Many misc fixes
+  - Many misc improvements
+  - Reverse engineering
+  - Extensive cutscene fixes
+  - [Text Strings Revision](https://www.moddb.com/games/freelancer/downloads/freelancer-text-strings-revision) *([Mirror](https://github.com/FLHDE/freelancer-text-strings-revision))*
+  - [FLSharp plugin](https://github.com/BC46/FLSharp)
+  - [FL Lighting Bug Fix](https://github.com/FLHDE/fl-lighting-bug-fix)
+  - [VersionText plugin](https://github.com/FLHDE/VersionText)
+- [Bidza](https://github.com/bidzapfc)
+  - Regeneratable NPC shields
+- [Bolte](https://github.com/bolte-io)
+  - Support
+  - Testing
+- Buck Danny
+  - [Unofficial FL SP 1.4 patch](https://www.moddb.com/games/freelancer/downloads/freelancer-unofficial-patch-14) *(included in Jason's Freelancer Patch)*
+- [Caenen](https://github.com/Caenen)
+  - Sun death zone fixes
+  - Rumor fixes
+  - Loot chance fixes for regenerating NPC shields
+- [Callum McGing](https://github.com/CallumDev)
+  - [flplusplus plugin](https://github.com/FLHDE/flplusplus)
+- [crosire](https://github.com/crosire)
+  - [ReShade](https://reshade.me/)
+- [DAVENAT0R](https://www.moddb.com/members/davenator1)
+  - [Flat Interface](https://www.moddb.com/games/freelancer/addons/freelancer-flat-interface)
+  - [Flat UI Icons V2](https://www.moddb.com/games/freelancer/addons/flat-ui-icons-v2)
+  - [Custom HD Universe map](https://www.moddb.com/games/freelancer/news/freelancer-hd-starsphere-pack)
+  - [New interface](http://www.mediafire.com/download/4qluqu7564lztvs/New+interface.rar)
+- [Dege](https://github.com/dege-diosg)
+  - [dgVoodoo2](http://dege.freeweb.hu/dgVoodoo2/dgVoodoo2/)
+- DF, [OutCast](https://the-starport.com/forums/user/outcast) & [BC46](https://github.com/BC46)
+  - [cyrillic_chat plugin](https://github.com/FLHDE/cyrillic_chat)
+- [dmutlu](https://github.com/dmutlu)
+  - [FL Save Convert](https://github.com/dmutlu/fl_convert)
+- [DragonFire](https://github.com/Drakohen)
+  - Player engine trails and fixes
+  - System ini improvements
+  - Visual engine effect and sound effect additions
+  - HQ Music compression
+  - Support
+  - Testing
+- [Elisha Riedlinger](https://github.com/elishacloud)
+  - [DxWrapper](https://github.com/elishacloud/dxwrapper)
+- [FireFlyEx](https://github.com/fireflyex)
+  - [Freelancer SDK/QuickFix](http://lancersreactor.org/filebase/index.php?file/619-freelancer-quickfix-1-0c/) *(included in Jason's Freelancer Patch)*
+  - Storyline loadout fixes
+  - Patrol path fixes
+- [Freestalker.fl](https://github.com/Freestalkerdotfr)
+  - [FLHQmusics Remaster](https://www.moddb.com/games/freelancer/addons/flhqmusics-remaster-read-description)
+  - New commodity icon
+  - HD targeting icons
+- [IrateRedKite](https://github.com/IrateRedKite)
+  - [Planetscapes Fixed for 16:9 Resolutions](https://www.moddb.com/games/freelancer/addons/planetscapes-fixed-for-169-resolutions)
+  - THN script fixes
+  - ALE effect fixes
+  - Fixed weapon platform radar animation
+  - Fixed Hamburg cityscape spinners animation
+- [Jason Hood](https://github.com/adoxa)
+  - [Call Sign plugin](http://adoxa.altervista.org/freelancer/plugins.html#callsign)
+  - [Console plugin](http://adoxa.altervista.org/freelancer/plugins.html#console)
+  - [Hail plugin](http://adoxa.altervista.org/freelancer/plugins.html#hail)
+  - [HUDless plugin](http://adoxa.altervista.org/freelancer/plugins.html#hudless)
+  - [HUD Shift plugin](http://adoxa.altervista.org/freelancer/plugins.html#hudshift)
+  - [Jason's Freelancer Patch v1.25](http://adoxa.altervista.org/freelancer/index.html)
+  - [JFLP.DLL](http://adoxa.altervista.org/freelancer/index.html)
+  - [MP Rep plugin](http://adoxa.altervista.org/freelancer/plugins.html#mprep)
+  - [MP3 Codec Fix](http://adoxa.altervista.org/freelancer/plugins.html#mp3codec)
+  - [Numeric Damage plugin](http://adoxa.altervista.org/freelancer/plugins.html#numeric)
+  - [Ranks plugin](http://adoxa.altervista.org/freelancer/plugins.html#ranks)
+  - [Story Factions plugin](http://adoxa.altervista.org/freelancer/plugins.html#storyfactions)
+  - [Territory plugin](http://adoxa.altervista.org/freelancer/plugins.html#territory)
+  - [Turret Zoom plugin](http://adoxa.altervista.org/freelancer/plugins.html#turretzoom)
+  - [Wheel Scroll plugin](http://adoxa.altervista.org/freelancer/plugins.html#wheelscroll)
+  - [Zone plugin](http://adoxa.altervista.org/freelancer/plugins.html#zone)
+  - Support
+- Jean-loup Gailly, [Mark Adler](https://github.com/madler) & zlib-ng contributors
+  - [zlib-ng](https://github.com/zlib-ng/zlib-ng)
+- [Jeider](https://github.com/Jeider) & Whiskas T-Mech
+  - [Freelancer Advanced Widescreen HUD](https://www.moddb.com/mods/freelacer-advanced-widescreen-hud)
+- [M0tah](https://the-starport.com/forums/user/m0tah)
+  - [DelayDisplay plugin](https://github.com/FLHDE/DelayDisplay)
+  - [MultiIntro plugin](https://github.com/FLHDE/MultiIntro-Updated)
+- [Microsoft](https://github.com/microsoft)
+  - [Freelancer Patch 1.1](https://www.moddb.com/games/freelancer/downloads/freelancer-patch-11)
+- [Raikkonen](https://github.com/oliverpechey)
+  - Workflow script for automatically downloading the latest FLHook release
+  - Support
+  - Testing
+- [Raikkonen](https://github.com/oliverpechey), [Keenan Weaver](https://github.com/keenanweaver) & [BC46](https://github.com/BC46)
+  - [Freelancer: HD Edition Installer](https://github.com/FLHDE/freelancer-hd-edition-installer)
+- [Skotty](https://github.com/erikroe)
+  - Text improvements
+  - Texture improvements
+  - General vanilla Freelancer bug fixes
+  - General improvements
+  - Weapon animation fixes
+- [Thaddeus](https://github.com/thaddeus-ex)
+  - Solar and weapon model fixes
+  - Bonn and Aomori station door fixes
+- [The Starport](https://github.com/TheStarport) & FLHook contributors
+  - [FLHook](https://github.com/TheStarport/FLHook)
+- [Venemon](https://www.moddb.com/members/venemon)
+  - [Dynamic Target Screen plugin](https://github.com/FLHDE/DynamicTargetScreen)
+  - Reverse engineering
+- [Why485](https://github.com/brihernandez)
+  - [The Big Huge Effects Pack](https://the-starport.net/freelancer/forum/viewtopic.php?topic_id=1317)
+- [Worldwave](https://github.com/Worldwave)
+  - [Freelancer Space Suites Remaster](https://github.com/Freelancer-Sirius-Revival/FLSR/pull/497)
+- [XxSARGExX](https://github.com/XxSARGExX)
+  - Civilian engine effects
+
+If you notice anything missing from the credits section, please [raise an issue](https://github.com/FLHDE/freelancer-hd-edition/issues) or contact us on [Discord](https://discord.gg/HkAeTaFVQk).
