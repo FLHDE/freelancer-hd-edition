@@ -1,5 +1,7 @@
 # Credits
 
+## Main contributions
+
 - [BC46](https://github.com/BC46)
   - Mod management
   - [HD Base Interiors and Planetscapes](https://www.moddb.com/addons/freelancer-hd-base-interiors-and-planetscapes) *([Mirror](https://github.com/FLHDE/freelancer-hd-base-interiors-and-planetscapes))*
@@ -124,5 +126,25 @@
   - [Freelancer Space Suites Remaster](https://github.com/Freelancer-Sirius-Revival/FLSR/pull/497)
 - [XxSARGExX](https://github.com/XxSARGExX)
   - Civilian engine effects
+
+## Thanks
+
+- [Aingar](https://github.com/Aingar)
+- [Cannon](https://the-starport.com/forums/user/cannon)
+- [Claude](https://github.com/claude)
+- Dev
+- [Fox](https://the-starport.com/forums/user/foxunit01)
+- [FriendlyFire](https://github.com/Friendly0Fire)
+- [Gibbon](https://www.moddb.com/members/gibbon)
+- [Laz](https://github.com/Lazrius)
+- [Rimshot](https://the-starport.com/forums/user/rimshot)
+- [Schmackbolzen](https://github.com/Schmackbolzen)
+- [Squaresome](https://github.com/HaydnTrigg)
+- Stone-D
+
+## Special thanks
+
+- [Freelancer: HD Edition Discord](https://discord.gg/HkAeTaFVQk) Members
+- Freelancer Community
 
 If you notice anything missing from the credits section, please [raise an issue](https://github.com/FLHDE/freelancer-hd-edition/issues) or contact us on [Discord](https://discord.gg/HkAeTaFVQk).
