@@ -1,5 +1,170 @@
 # Changelog
 
+## [[v0.8] - 2026-12-18](https://github.com/FLHDE/freelancer-hd-edition/releases/tag/0.8)
+
+### Visual
+
+- Added updated HD nebula textures
+- Added entirely new HD vanilla space station and solar textures
+- Added new HD vanilla lava and ice asteroid textures
+- Added a new HD vanilla smoke texture
+- Replaced the chat box's background texture with an HD version
+- Added a dark version of the chat box's background texture (Dark HUD option)
+- Reduced the contrast of the ice planet detailmap texture
+- Made the yellow parts of the Pirate ships brighter in the dark
+- Removed some artefacts from the Edge nebula tile texture
+- Reduced the sizes of crater patterns on some planets
+- Improved general texture quality (enabled linear filtering instead of point filtering)
+
+### Features
+- [Installer updates](https://github.com/FLHDE/freelancer-hd-edition-installer/releases/tag/0.8)
+- Added support for typing Ukrainian and some additional Russian characters into the game's text boxes ([cyrillic_chat](https://github.com/FLHDE/cyrillic_chat) plugin)
+- Added various unused/missing base interior animations
+- Removed the maximum docking initiation distance
+- Added several unused weapon animations
+- Added support for directly connecting to Freelancer servers [by adding IPs to a config file](https://github.com/FLHDE/freelancer-hd-edition/blob/adbef1acf74fa7e1f73799e8262ec066024738be/EXE/flplusplus.ini#L60-L63) ([flplusplus](https://github.com/FLHDE/flplusplus) update)
+- Added the [flplusplus](https://github.com/FLHDE/flplusplus) plugin to FLServer
+- Added a way to [confine the cursor to the game window](https://github.com/FLHDE/freelancer-hd-edition/blob/adbef1acf74fa7e1f73799e8262ec066024738be/EXE/flplusplus.ini#L51-L53) ([flplusplus](https://github.com/FLHDE/flplusplus) update)
+- Added a way to [disable VSync](https://github.com/FLHDE/freelancer-hd-edition/blob/adbef1acf74fa7e1f73799e8262ec066024738be/EXE/flplusplus.ini#L54-L56) ([flplusplus](https://github.com/FLHDE/flplusplus) update)
+- Added a way to [adjust the game's framerate limit](https://github.com/FLHDE/freelancer-hd-edition/blob/adbef1acf74fa7e1f73799e8262ec066024738be/EXE/flplusplus.ini#L57-L58) ([flplusplus](https://github.com/FLHDE/flplusplus) update)
+- Added a button to the Contact List that toggles the Top-Down mode in the Target View ([Dynamic Target Screen](https://github.com/FLHDE/DynamicTargetScreen) plugin)
+- Added new [Console](https://github.com/FLHDE/Console) commands (see `help` command for usage):
+    - `setship`
+    - `drain(self/tgt)`
+    - `kill(self/tgt)`
+    - `(un)mark`
+    - `voice`
+    - `commands`
+    - `coin`
+    - `dice`
+    - `ping`
+    - `print/say`
+    - `time`
+    - `cargo`
+- [Console](https://github.com/FLHDE/Console)'s `play` command can now play sounds stored in UTF files
+- Enabled sub-targeting buttons when any ship is selected
+- Added an Easter Egg
+    - Left-click the version text in the Main Menu while Holding **Shift** to reveal part one;
+    - Left-click the version text in the Main Menu multiple times while Holding **Ctrl** to reveal part two
+- Added custom targeting cursor colors for group members and players who sent a trade request ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Show infocards of dynamic story bases such as Benford and Baxter in the Current Information window ([FLSharp](https://github.com/BC46/FLSharp) update)
+
+### Fixes
+- Updated NPCs at Kabukicho Depot to sell the location of Kagoshima Depot instead of Ohashi Border Station
+- Fixed in-game screenshots not always working ([flplusplus](https://github.com/FLHDE/flplusplus) update)
+- Fixed in-game screenshots potentially not being saved on some systems due to invalid file names being generated ([flplusplus](https://github.com/FLHDE/flplusplus) update)
+- Fixed FLServer using the wrong save game directory on some systems
+- Restored the original names of the James Morrell and Edward Kane wrecks
+- Restored the original name of the Tain Asteroid Field in Edinburgh
+- Fixed the Hail button (Radio key) not working outside third person mode
+- Fixed the Medic appearing after the camera switched in the post Freeport-7 Manhattan cutscene
+- Temporarily removed the Global Server Workaround plugin to fix startup crashes on some systems
+- Fixed the current worth (Player Status menu) in Multiplayer not showing after closing the faction infocard
+- Fixed one Prototype fighter not spawning in Mission 11
+- Fixed issues with shadows rendering under the player ship inside bases while using DxWrapper
+- Fixed rare startup crashes (updated Story Factions plugin)
+- No longer show the comm window and new chat messages when the HUD is hidden ([HUDless](https://github.com/FLHDE/Hudless_edit) plugin update)
+- Removed bright center from the Red Giants and Red Dwarves as these suns did not have that in vanilla
+- Fixed the Window cursor moving to the top-left of the screen after exiting the game in fullscreen mode
+- Fixed the "beam Manhattan" command in FLHook beaming to a broken base
+- Fixed bugs in FLHook that caused potential server crashes on some systems ([FLHook](https://github.com/FLHDE/FLHook) update)
+
+### Vanilla bug fixes
+- Fixed the Order Beta pilot from Mission 13 having the wrong costume
+- Fixed the Omega-41 Neutron Star missing a description in its infocard
+- Fixed an issue where ringed planets' axes were not aligned with their rings
+- Fixed the Neutron Star's effect speed possibly accumulating over time
+- Fixed an NPC at the Rochester Base bar claiming to sell the location of Montezuma Base while Dawson Base would be revealed on the Nav Map upon accepting
+- Fixed an NPC at the Kreuzberg Depot bar claiming to sell the location of Pirna Border Station while Vogtland Base would be revealed on the Nav Map upon accepting
+- Fixed errors about an invalid audio codec being spammed in the game's log file on Wine ([flplusplus](https://github.com/FLHDE/flplusplus) update)
+- Fixed some bases offering missions that take place too close to the sun
+- Added a missing space to Benford Station's infocard
+- Replaced occurrences of "Order Base" (Planet Toledo's old name) with "Planet Toledo"
+- Changed "PLANETARY ARCH" in Tekagi's Base's arrival text to "TEKAGI'S BASE"
+- Renamed references to "Liberty Armed Forces" to "Liberty Navy"
+- Fixed Mahon and Gikka being referred to as Dust Clouds (they're Dust Fields)
+- Fixed Mahon Dust Field's name not being typographically correct
+- Capitalized "Four Weeks Later" in the final Manhattan arrival message to be consistent with other arrival messages
+- Added allies and enemies to the Order and Nomads infocards to be consistent with other faction infocards
+- Fixed the Starflier infocard missing turret mounts
+- Made all text-based references to the Sirius Sector consistent
+- Removed an incorrect apostrophe in a Mollys rumor
+- Added a thousand separator to the credit rewards in the story mission offers
+- Fixed typos in the principal cast names (in-game credits)
+- Fixed references to Juni's official name using the wrong apostrophe
+- Fixed the Mission 11 Navy Satellite having the wrong infocard
+- Fixed the Dyson Airlock shield in Mission 13 having a gap beneath it
+- Fixed "Player Deaths" not being capitalized in FLServer's Statistics menu
+- Fixed a Humpback flying backwards on the Planet New Berlin cityscape
+- Fixed the Planet Hamburg cityscape spinners animation
+- Fixed the Mission 10 Osiris cutscene arrival text mentioning New York instead of Hamburg
+- Fixed the Liner ships missing a loadout in the Planetchunks menu intro
+- Fixed the Robot at the Ainu Depot bar telling a rumor about it graduating from university
+- Fixed the Rheinland Military ships part of the reinforcing Battleship Loki fleet having no names during Mission 10
+- Fixed the asteroids in the base bar backgrounds moving downwards instead of being static
+- Fixed Planet Hiran in Sigma-19 having an atmosphere size that did not match its radius
+- Fixed the Request to Trade button flickering when maximizing the HUD
+- Fixed potential animation-related crashes
+- Fixed the server placing mines that were invisible to players despite still dealing damage
+- Fixed the base-side location frame flickering when opening some dealer menus with the Transition Scripts option disabled
+- Fixed Cargo Pods being unselectable in the Target View wireframe
+- Fixed the weapon group hotkeys not repeating
+- Fixed the race track rings being visible across the entire system on low draw distance settings
+- Possibly fixed Freelancer crashing on startup if DirectPlay failed to initialize
+- Fixed Freelancer crashing when selecting a modded/malformed save file in the F1 Load Game menu ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed Freelancer sometimes crashing when closing the Server Filter dialog ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the game speed sometimes suddenly increasing when opening the Server Filter dialog ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the dealer menu not opening when clicking the dealer twice ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed several crashes that can occur when opening the dealer menus ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed random mission waypoints having no infocard ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed players getting kicked from the server for purchasing the same ship twice ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed Freelancer sometimes remaining open in the Task Manager after closing the game ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed another very rare and inconsistent crash in alchemy.dll, file offset `0x77cb` ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed ships without a faction having a blank faction in the Current Information window ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the first entry of every sold item category being misaligned in the Current Information window on some resolutions ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the in-game mouse cursor remaining visible when the cursor is outside game the window in (borderless) windowed mode ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the Windows mouse cursor flickering when it touches the screen borders in borderless windowed mode ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed pilots with long names having their name truncated in the Current Information window, comm text, and the "Hand over your cargo" dialog ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the mouse cursor being initially positioned in the top-left corner in fullscreen mode ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the camera stuttering when switching to third-person view ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the third person camera motion being tied to the game's frame rate ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the maneuver frame flickering after the undocking sequence ends ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the equipment stats flickering in the inventory menu when (un)mounting equipment and purchasing equipment with limited availability ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the previous and next Sub-Target hotkeys messing up the Target Status window when the Target View is not open ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the Formation List hotkey messing up the Target Status window when not in formation ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed the "Request to Trade" button blinking when opening the Target Status window ([FLSharp](https://github.com/BC46/FLSharp) update)
+
+### Misc
+- Added an infocard to the Mission 1B Rogue Base
+- Restored the name changes made to the final generators in Mission 13
+- Updated the infocards of the Dyson City platforms and the Nomad City
+- Restored the infocard of the Nomads faction
+- Ensure the game's first-time machine speed test is always skipped and the best possible machine speed is always assumed
+- Updated [zlib-ng](https://github.com/zlib-ng/zlib-ng) to v2.3.3
+- Show which save game directory Freelancer will use in the game's log file ([flplusplus](https://github.com/FLHDE/flplusplus) update)
+- Added an option to [make the game playable with a touchpad](https://github.com/FLHDE/freelancer-hd-edition/blob/adbef1acf74fa7e1f73799e8262ec066024738be/EXE/flplusplus.ini#L48-L50) ([flplusplus](https://github.com/FLHDE/flplusplus) update)
+- Updated the way how the maximum effect render distance is scaled based on the selected setting
+- Updated [DxWrapper](https://github.com/elishacloud/dxwrapper) to v1.9.8700.25
+- Added a space between the cargo name and quantity in the "Hand over your cargo or I'll open fire" text
+- Added an alternative fix for the interior lighting bug ([FL Lighting Bug Fix](https://github.com/FLHDE/fl-lighting-bug-fix) plugin)
+- Fixed typos in FLServer's readme
+- Updated the Dublin Racetrack Buoy infocard
+- Updated the infocard of the Large Space Station seen during Destroy Installation missions
+- Added a generic contraband icon to all random mission items
+- Disabled the Goto maneuver during the Mission 6 race against Hovis to prevent the player from getting pushed away from the gates
+- Allow Freelancer.exe to use up to 4 GB of memory
+- Automatically applied the option that prevents Countermeasure Droppers from being activated by right-clicking
+- Restored the width of the gauge bars to the vanilla value
+- Show a warning on the screen if the user attempts to start Mission 13 with either of the two Open Single Player options enabled
+- Increased the FLHook base idle time limit to 2 hours
+- Improved the code logic that prevents players with high frame rates from jittering on servers ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Show a fallback infocard in the Current Information window if the selected solar has no infocard ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Updated the shield infocards to show the actual shield capacity reduced by the offline threshold ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Allow the player to enter formation with hostile group members ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Group members part of a hostile faction no longer show up as hostile ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Increased Freelancer's limit of simultaneously enabled lights to at most 10 ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Added [a license](https://github.com/FLHDE/freelancer-hd-edition/blob/main/LICENSE.txt) that allows mod creators to freely use Freelancer: HD Edition assets under some basic conditions
+
 ## [[v0.7.1] - 2025-07-15](https://github.com/FLHDE/freelancer-hd-edition/releases/tag/0.7.1)
 
 ### Features
