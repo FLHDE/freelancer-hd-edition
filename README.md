@@ -61,17 +61,5 @@ For the best vanilla Multiplayer experience with this mod, check out the [Zoner 
 - [Frontierspace](https://discord.gg/XhPbHKRu8f)
 - [Freelancer Co-op Campaign Mod](https://www.moddb.com/mods/freelancer-co-op-campaign-mod)
 
-## Related projects
-- [Freelancer: HD Edition Installer](https://github.com/FLHDE/freelancer-hd-edition-installer)
-  - Source code for the Inno Setup script which is used to install Freelancer: HD Edition.
-- Content that is free to use in other mods or anything else, no questions asked:
-  - [HD Base Interiors and Planetscapes](https://github.com/FLHDE/freelancer-hd-base-interiors-and-planetscapes) *([Mod DB](https://www.moddb.com/addons/freelancer-hd-base-interiors-and-planetscapes))*
-  - [HD Character Models](https://github.com/FLHDE/freelancer-hd-character-models) *([Mod DB](https://www.moddb.com/addons/freelancer-hd-character-models))*
-  - [HD Icons and HUD Backgrounds](https://github.com/FLHDE/freelancer-hd-icons-and-hud-backgrounds) *([Mod DB](https://www.moddb.com/games/freelancer/addons/freelancer-hd-icons-and-hud-backgrounds))*
-  - [Maximized Draw Distances](https://github.com/FLHDE/freelancer-maximized-draw-distances) *([Mod DB](https://www.moddb.com/games/freelancer/downloads/freelancer-maximized-draw-distances))*
-  - [Text Strings Revision](https://github.com/FLHDE/freelancer-text-strings-revision) *([Mod DB](https://www.moddb.com/games/freelancer/downloads/freelancer-text-strings-revision))*
-
-More related projects can be found on the [FLHDE organization GitHub page](https://github.com/FLHDE).
-
 ## Contributing
 Have something to contribute to make the mod even better? Feel free to create a pull request or feature request! We are always open to new suggestions and improvements. Making the repository public has allowed us as a community to create the best possible vanilla improvement for Freelancer out there.

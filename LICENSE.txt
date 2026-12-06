@@ -1,0 +1,135 @@
+Freelancer: HD Edition License
+
+Copyright (c) 2021-2026
+Freelancer: HD Edition Development Team and Contributors
+
+Freelancer: HD Edition includes files and software under multiple licenses.
+Every section lists which license applies to which files or software.
+
+
+-------------------------------------------------------------------------------
+Mod files
+-------------------------------------------------------------------------------
+
+Mod files meaning all files authored by the Freelancer: HD Edition Development
+Team and Contributors as part of Freelancer: HD Edition. This includes files
+such as ini files, UTF files, textures, EXE files like Freelancer.exe, DLL
+files like Common.dll and Content.dll, etc. Files and software listed in the
+later sections of this license, such as the open source programs, plugins, and
+font files, are not mod files, even if some of them were made by the
+Freelancer: HD Edition Development Team and Contributors; their own licenses
+or terms apply instead. Files and software made by third parties are not mod
+files either. The Freelancer: HD Edition Development Team and Contributors do
+not claim ownership over the original Freelancer* game engine, code, or assets.
+This license applies exclusively to the original creative work, modifications,
+and patches authored as part of Freelancer: HD Edition. The underlying game
+belongs to Microsoft.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the mod files, to use, modify, and redistribute them as part of any
+Freelancer* modification, to the extent of the rights held by the authors of
+the mod files. This permission does not extend to any original Freelancer*
+code or assets contained in the mod files. A project based on a
+reimplementation of the Freelancer* engine, such as Librelancer, also counts as
+a Freelancer* modification. The permission is granted provided the following
+conditions are met:
+
+1.  The individual author(s) of the mod files are explicitly credited in the
+    documentation of the Freelancer* modification for authoring the mod files
+    in question. Please carefully look at the credits section in the CREDITS.md
+    file to see who authored what.
+2.  The name(s) of the author(s) of the original mod files shall not be used to
+    endorse or promote the Freelancer* modification derived from the mod files
+    without specific prior written permission.
+3.  The origin of the mod files must not be misrepresented; you must not claim
+    that you made the original mod files. Modified versions of the mod files
+    must be plainly marked as such.
+4.  The mod files may not be used for commercial purposes; the Freelancer*
+    modification that includes, uses, or redistributes the mod files must not
+    make money in any way. This includes selling the modification, putting any
+    part of it behind a paywall or early-access tier, and selling ships, items,
+    or other perks on servers running the modification. Accepting voluntary and
+    optional donations to support the Freelancer* modification's development
+    or to cover server hosting costs is permitted, provided the modification
+    itself remains entirely free and donors receive no in-game advantage.
+    Making videos, streams, or screenshots of the modification is not affected
+    by this condition.
+5.  The Freelancer* modification derived from the mod files must not claim to
+    be a successor, official continuation, or replacement of
+    Freelancer: HD Edition. It shall not pretend to be Freelancer: HD Edition,
+    either. The Freelancer* modification may not include
+    "Freelancer: HD Edition" in its name or have a name that may result in
+    users believing it is the original Freelancer: HD Edition project.
+6.  The Freelancer* modification derived from the mod files must require users
+    to have an original copy of the game in order to function. It shall not
+    include a copy of the original game, nor any original game files beyond
+    those needed to apply the modification.
+7.  Modified versions of the mod files remain under this license. Original work
+    in the Freelancer* modification that is not derived from the mod files may
+    be released under any license its author(s) choose.
+8.  The above copyright statement, this list of conditions and the following
+    disclaimer shall be included in all copies and distributions of the mod
+    files. If multiple mod files are copied and/or distributed, the elements
+    only need to be included once.
+
+THE MOD FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE MOD FILES OR THE USE OR OTHER DEALINGS IN THE MOD FILES.
+
+* Freelancer meaning the space game Freelancer developed by Digital Anvil and
+published in 2003 by Microsoft Game Studios
+(see https://en.wikipedia.org/wiki/Freelancer_(video_game)).
+
+
+-------------------------------------------------------------------------------
+Acknowledgements
+-------------------------------------------------------------------------------
+
+Freelancer: HD Edition makes use of open source software which is released
+under various licenses. All used open source programs and the location of
+their accompanying license files are as follows:
+
+- FLSharp:                  EXE/FLSharp_LICENSE.txt
+- FL Lighting Bug Fix:      EXE/LightingBugFix_LICENSE.txt
+- VersionText:              EXE/VersionText_LICENSE.txt
+- flplusplus:               EXE/flplusplus_license.txt
+- ReShade:                  EXE/ReShade_LICENSE.txt
+- cyrillic_chat:            EXE/cyrillic_chat_LICENSE.txt
+- FL Save Convert:          EXE/FL Save Convert LICENSE.txt
+- DxWrapper:                EXE/dxwrapper_license.txt
+- zlib-ng:                  EXE/zlib-ng_license.txt
+- MultiIntro Updated:       EXE/MultiIntro-Updated_LICENSE.txt
+- FLHook:                   EXE/FLHook_LICENSE.txt
+- Dynamic Target Screen:    EXE/TargetScreen_LICENSE.txt
+
+When using these open source programs in projects outside of
+Freelancer: HD Edition, the conditions specified in the accompanying license
+file(s) must be met.
+
+
+-------------------------------------------------------------------------------
+Freelancer plugins by Jason Hood
+-------------------------------------------------------------------------------
+
+Freelancer: HD Edition includes several plugins created by Jason Hood, see the
+credits section in the CREDITS.md file for a full list. Any mod may freely use
+these plugins, as stated on Jason Hood's website:
+http://adoxa.altervista.org/freelancer/plugins.html.
+
+
+-------------------------------------------------------------------------------
+Proprietary software
+-------------------------------------------------------------------------------
+
+Any files or software used in Freelancer: HD Edition which were not authored by
+the Freelancer: HD Edition Development Team and Contributors and are not
+explicitly mentioned in the previous chapters are not covered by this license;
+their own terms apply. This includes but may not be limited to: dgVoodoo2, some
+Freelancer plugins, ReShade effects, and font files. Please carefully check the
+credits section in the CREDITS.md file and consult the readme of the software
+in question to determine how it can be used, copied, and distributed in other
+projects. If no such documentation exists for the software in question, then it
+cannot be distributed nor copied without explicit permission from the author(s).
