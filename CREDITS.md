@@ -20,7 +20,7 @@
   - Many misc improvements
   - Reverse engineering
   - Extensive cutscene fixes
-  - [Text Strings Revision](https://www.moddb.com/games/freelancer/downloads/freelancer-text-strings-revision) *([Mirror](https://github.com/FLHDE/freelancer-text-strings-revision))*
+  - [Text Strings Revision](https://github.com/FLHDE/freelancer-text-strings-revision)
   - [FLSharp plugin](https://github.com/BC46/FLSharp)
   - [FL Lighting Bug Fix](https://github.com/FLHDE/fl-lighting-bug-fix)
   - [VersionText plugin](https://github.com/FLHDE/VersionText)
@@ -75,13 +75,13 @@
   - Fixed Hamburg cityscape spinners animation
 - [Jason Hood](https://github.com/adoxa)
   - [Call Sign plugin](http://adoxa.altervista.org/freelancer/plugins.html#callsign)
-  - [Console plugin](http://adoxa.altervista.org/freelancer/plugins.html#console)
+  - [Console plugin](https://github.com/FLHDE/Console)
   - [Hail plugin](http://adoxa.altervista.org/freelancer/plugins.html#hail)
-  - [HUDless plugin](http://adoxa.altervista.org/freelancer/plugins.html#hudless)
-  - [HUD Shift plugin](http://adoxa.altervista.org/freelancer/plugins.html#hudshift)
+  - [HUDless plugin](https://github.com/FLHDE/HUDless_edit)
+  - [HUD Shift plugin](https://github.com/FLHDE/HudShift)
   - [Jason's Freelancer Patch v1.25](http://adoxa.altervista.org/freelancer/index.html)
   - [JFLP.DLL](http://adoxa.altervista.org/freelancer/index.html)
-  - [MP Rep plugin](http://adoxa.altervista.org/freelancer/plugins.html#mprep)
+  - [MP Rep plugin](http://adoxa.altervista.org/freelancer/plugins.html#mprep) and the [version without the reputation requirements feature](https://github.com/FLHDE/MPRep_no_level_reqs)
   - [MP3 Codec Fix](http://adoxa.altervista.org/freelancer/plugins.html#mp3codec)
   - [Numeric Damage plugin](http://adoxa.altervista.org/freelancer/plugins.html#numeric)
   - [Ranks plugin](http://adoxa.altervista.org/freelancer/plugins.html#ranks)
@@ -116,7 +116,7 @@
   - Solar and weapon model fixes
   - Bonn and Aomori station door fixes
 - [The Starport](https://github.com/TheStarport) & FLHook contributors
-  - [FLHook](https://github.com/TheStarport/FLHook)
+  - [FLHook](https://github.com/FLHDE/FLHook)
 - [Venemon](https://www.moddb.com/members/venemon)
   - [Dynamic Target Screen plugin](https://github.com/FLHDE/DynamicTargetScreen)
   - Reverse engineering
