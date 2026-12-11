@@ -68,6 +68,7 @@
 - Fixed the Window cursor moving to the top-left of the screen after exiting the game in fullscreen mode
 - Fixed the "beam Manhattan" command in FLHook beaming to a broken base
 - Fixed bugs in FLHook that caused potential server crashes on some systems ([FLHook](https://github.com/FLHDE/FLHook) update)
+- Fixed the warning "invalid sound reference to name mix_s019e_1" being logged when starting the first Mission 4 cutscene
 
 ### Vanilla bug fixes
 - Fixed the Order Beta pilot from Mission 13 having the wrong costume
@@ -153,6 +154,7 @@
 - Added a generic contraband icon to all random mission items
 - Disabled the Goto maneuver during the Mission 6 race against Hovis to prevent the player from getting pushed away from the gates
 - Allow Freelancer.exe to use up to 4 GB of memory
+- Disabled the typing effect of the target and sub-target name in the target view every time a new target is selected
 - Automatically applied the option that prevents Countermeasure Droppers from being activated by right-clicking
 - Restored the width of the gauge bars to the vanilla value
 - Show a warning on the screen if the user attempts to start Mission 13 with either of the two Open Single Player options enabled
