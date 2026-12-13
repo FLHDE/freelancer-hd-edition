@@ -134,6 +134,7 @@
 - Fixed the previous and next Sub-Target hotkeys messing up the Target Status window when the Target View is not open ([FLSharp](https://github.com/BC46/FLSharp) update)
 - Fixed the Formation List hotkey messing up the Target Status window when not in formation ([FLSharp](https://github.com/BC46/FLSharp) update)
 - Fixed the "Request to Trade" button blinking when opening the Target Status window ([FLSharp](https://github.com/BC46/FLSharp) update)
+- Fixed female ALG pilots having no shoulders
 
 ### Misc
 - Added an infocard to the Mission 1B Rogue Base
