@@ -158,8 +158,8 @@ If you run into any problems, check the [Wiki](https://github.com/FLHDE/freelanc
 
 Still stuck? Ask for help on [Discord](https://discord.gg/HkAeTaFVQk).
 
-**Found a bug?** First make sure you are using the [latest release](https://github.com/FLHDE/freelancer-hd-edition/releases/latest), as older versions are not supported. Then [open an issue](https://github.com/FLHDE/freelancer-hd-edition/issues) and include:
-- System specifications
+**Found a bug?** First make sure you are using the [latest release](https://github.com/FLHDE/freelancer-hd-edition/releases/latest), as older versions are not supported. Also check the [list of existing issues](https://github.com/FLHDE/freelancer-hd-edition/issues) to see if your bug has already been reported. If not, [open a new issue](https://github.com/FLHDE/freelancer-hd-edition/issues/new) and include:
+- Your operating system and graphics card if relevant
 - List of options selected during the installation, if you used the installer
 - A description of the problem and steps to reproduce it
 - Screenshots and/or the game's log file (`FLSpew.txt`, located in `%LocalAppData%\Freelancer`) if relevant

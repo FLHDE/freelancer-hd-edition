@@ -68,7 +68,7 @@ Feature requests are welcome too. [Open an issue](https://github.com/FLHDE/freel
 - Why it would improve the game
 - Whether it should be optional, keeping the [project philosophy](#project-philosophy) in mind
 
-You may also request features and discuss them on [Discord](https://discord.gg/HkAeTaFVQk).
+You may also request features and discuss ideas on [Discord](https://discord.gg/HkAeTaFVQk) and in [Github Discussions](https://github.com/FLHDE/freelancer-hd-edition/discussions).
 
 ## Submitting Pull Requests
 
