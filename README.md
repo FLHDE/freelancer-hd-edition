@@ -1,5 +1,5 @@
 # Freelancer: HD Edition
-![Freelancer: HD Edition](https://i.imgur.com/PQYgihV.png)
+![Freelancer: HD Edition](.github/img/FreelancerHDE_logo_small.png)
 
 [![GitHub release](https://img.shields.io/github/release/FLHDE/freelancer-hd-edition.svg)](https://GitHub.com/FLHDE/freelancer-hd-edition/releases/)
 [![Github all releases](https://img.shields.io/github/downloads/FLHDE/freelancer-hd-edition/total.svg)](https://GitHub.com/FLHDE/freelancer-hd-edition/releases/)
@@ -99,8 +99,8 @@ The installer does not work on Windows Vista and XP, so use this method on those
 
 1. Start with a **clean** Freelancer installation. You may want to make a copy of your installation folder first, so the original stays intact.
 2. Download the latest mod files linked on the [Wiki](https://github.com/FLHDE/freelancer-hd-edition/wiki/Freelancer:-HD-Edition-mod-files-download).
-   > [!WARNING]
-   > Do not use GitHub's **Download ZIP** button, as it may produce an incomplete download. If you need the latest files from this repository, use the `git clone` command instead.
+> [!WARNING]
+> Do not use GitHub's **Download ZIP** button, as it may produce an incomplete download. If you need the latest files from this repository, use the `git clone` command instead.
 3. Extract the files into your Freelancer installation directory and allow all existing files to be overwritten.
 
 > [!CAUTION]
