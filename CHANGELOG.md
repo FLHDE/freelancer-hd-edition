@@ -1,6 +1,6 @@
 # Changelog
 
-## [[v0.8] - 2026-12-18](https://github.com/FLHDE/freelancer-hd-edition/releases/tag/0.8)
+## [[v0.8] - 2026-12-19](https://github.com/FLHDE/freelancer-hd-edition/releases/tag/0.8)
 
 ### Visual
 
@@ -69,6 +69,8 @@
 - Fixed the "beam Manhattan" command in FLHook beaming to a broken base
 - Fixed bugs in FLHook that caused potential server crashes on some systems ([FLHook](https://github.com/FLHDE/FLHook) update)
 - Fixed the warning "invalid sound reference to name mix_s019e_1" being logged when starting the first Mission 4 cutscene
+- Fixed the `park` [Console](https://github.com/FLHDE/Console) command crashing the game when using it during a landing/launching cutscene
+- Fixed the [Console](https://github.com/FLHDE/Console) chat box being presentable in the main menu after visiting it a second time
 
 ### Vanilla bug fixes
 - Fixed the Order Beta pilot from Mission 13 having the wrong costume
@@ -469,7 +471,7 @@
 - Fixed the Weapon Group buttons being incorrectly positioned on aspect ratios other than 16:9
 - Fixed Blood Dragons NPCs on Ainu Depot telling rumors which belonged to the Golden Chrysanthemums
 - Fixed the Freeport 5 bartender telling Corsair rumors instead of Zoner rumors
-- Fixed the Spew warning "Fix NomadRGB1_NomadAlpha1 texture verify failed: nomad surface" being logged when visiting the Nomad City system
+- Fixed the Spew warning "texture verify failed: nomad surface: NomadRGB1_NomadAlpha1" being logged when visiting the Nomad City system
 - Added a missing news vendor to Battleship Osiris in Omicron Minor
 - Fixed some end-game-related news stories and rumors not always showing up
 - Fixed a softlock that would occur if the player docked too early at Battleship Osiris during Mission 10
