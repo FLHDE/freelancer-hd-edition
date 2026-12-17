@@ -1,7 +1,7 @@
 # Freelancer: HD Edition
 ![Freelancer: HD Edition](.github/img/FreelancerHDE_logo_small.png)
 
-[![GitHub release](https://img.shields.io/github/release/FLHDE/freelancer-hd-edition.svg)](https://GitHub.com/FLHDE/freelancer-hd-edition/releases/)
+[![GitHub latest release](https://img.shields.io/github/release/FLHDE/freelancer-hd-edition.svg)](https://github.com/FLHDE/freelancer-hd-edition/releases/latest)
 [![Github all releases](https://img.shields.io/github/downloads/FLHDE/freelancer-hd-edition/total.svg)](https://GitHub.com/FLHDE/freelancer-hd-edition/releases/)
 [![GitHub stars](https://img.shields.io/github/stars/FLHDE/freelancer-hd-edition?style=social)](https://GitHub.com/FLHDE/freelancer-hd-edition/stargazers/)
 [![Discord](https://img.shields.io/discord/873144025350295612.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/HkAeTaFVQk)
